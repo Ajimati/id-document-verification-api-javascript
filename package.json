@@ -1,0 +1,41 @@
+{
+  "name": "veristack-id-document-verification-api-javascript",
+  "version": "1.0.0",
+  "private": true,
+  "description": "ID document verification API examples: OCR, MRZ and barcode reading and document liveness with the Veristack API",
+  "keywords": [
+    "id-verification",
+    "document-verification",
+    "ocr",
+    "mrz",
+    "passport",
+    "drivers-license",
+    "document-liveness",
+    "kyc",
+    "veristack",
+    "javascript",
+    "nodejs",
+    "api-client"
+  ],
+  "homepage": "https://veristack.id/apis/id-document-recognition",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/veristack-ai/id-document-verification-api-javascript.git"
+  },
+  "bugs": {
+    "url": "https://github.com/veristack-ai/id-document-verification-api-javascript/issues"
+  },
+  "license": "MIT",
+  "author": "Veristack (https://veristack.id)",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "read": "node examples/read.js",
+    "liveness": "node examples/liveness.js",
+    "verify": "node examples/verify.js",
+    "batch": "node examples/batch.js",
+    "web": "node web/server.js"
+  }
+}
